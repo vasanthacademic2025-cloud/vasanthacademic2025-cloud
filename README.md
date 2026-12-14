@@ -41,7 +41,7 @@ Coding Practice
 
 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/vasanth-renganathan-12a549305?utm_source=share_via&utm_content=profile&utm_medium=member_android
-- GitHub: 
+- GitHub: https://github.com/vasanthacademic2025-cloud
 - Email: vasanthacademic2025@gmail.com
 
 Always learning, always improving, and building my future in technology.
